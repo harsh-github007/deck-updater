@@ -25,11 +25,19 @@ the default for tokens without an `alias:` prefix.
 Try it on the bundled sample:
 
 ```bash
-python ../examples/make_samples.py ../examples/sample
-slidesync run ../examples/sample/config.json
+python ../examples/basic/make_samples.py ../out/sample
+slidesync run ../out/sample/config.json
 ```
 
-Run the tests with `pip install -e .[dev] && pytest`.
+Run the tests with `pip install -e '.[dev]' && pytest`.
+
+## Check the displayed values
+
+Use `{{Summary!B3|0%}}` for a whole percent. The Python formatter scales the
+value before it rounds, so `0.145` displays as `15%` and `-0.145` as `-15%`.
+Use `{{Summary!B4|date:hh:mm AM/PM}}` to display a time such as `02:05 PM`.
+Use `date:hh:mm` for the 24-hour value `14:05`. These patterns work for
+time-only cells and for cells that contain both the date and time.
 
 ## Notes
 

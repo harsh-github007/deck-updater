@@ -65,7 +65,10 @@ python examples/basic/make_samples.py out/sample
 slidesync run out/sample/config.json
 ```
 
-Open `out/sample/output/sales_update.pptx` and `log.csv` to see the result.
+Open `out/sample/output/sales_update.pptx` and `out/sample/output/log.csv`.
+The sample includes an unresolved reference so you can inspect the error log.
+See [Python display checks](python/README.md#check-the-displayed-values) for
+percentage rounding and 12-hour clock examples.
 
 ## Quick start: Excel
 
